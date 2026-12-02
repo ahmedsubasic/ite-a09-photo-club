@@ -1,4 +1,4 @@
-# Assignment 9: Version COntrol Systems
+# Assignment 9: Version Control Systems
 Ahmed Subasic, Wednesday group
 
 ## Part 1
